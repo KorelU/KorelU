@@ -13,7 +13,7 @@ For more information about me and some of the pinned projects below, please visi
 ## Quote of the Day
 
 <!--QOUTE_START-->
-> "It takes half your life before you discover life is a do-it-yourself project." - Napoleon Hill
+> "High thoughts must have high language." - Aristophanes
 <!--QUOTE_END-->
 
 *(Check back tomorrow for something new! 🙂)*
