@@ -13,7 +13,7 @@ For more information about me and some of the pinned projects below, please visi
 ## Quote of the Day
 
 <!--QOUTE_START-->
-> "High thoughts must have high language." - Aristophanes
+> "My definition of success is control." - Kenneth Branagh
 <!--QUOTE_END-->
 
 *(Check back tomorrow for something new! 🙂)*
