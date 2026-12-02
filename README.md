@@ -13,7 +13,7 @@ For more information about me and some of the pinned projects below, please visi
 ## Quote of the Day
 
 <!--QOUTE_START-->
-> "One never does wrong by doing right." - Norman Vincent Peale
+> "Absurdity is the ecstasy of intellectualism." - Criss Jami
 <!--QUOTE_END-->
 
 *(Check back tomorrow for something new! 🙂)*
