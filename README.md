@@ -13,7 +13,7 @@ For more information about me and some of the pinned projects below, please visi
 ## Quote of the Day
 
 <!--QOUTE_START-->
-> "From morning till night, we should never rely on a single thing." - Huang Po
+> "A leader leads by example, not by force." - Sun Tzu
 <!--QUOTE_END-->
 
 *(Check back tomorrow for something new! 🙂)*
