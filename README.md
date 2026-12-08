@@ -13,7 +13,7 @@ For more information about me and some of the pinned projects below, please visi
 ## Quote of the Day
 
 <!--QOUTE_START-->
-> "The salvation of the world lies in the human heart." - Vaclav Havel
+> "Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service." - Earl Nightingale
 <!--QUOTE_END-->
 
 *(Check back tomorrow for something new! 🙂)*
