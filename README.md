@@ -13,7 +13,7 @@ For more information about me and some of the pinned projects below, please visi
 ## Quote of the Day
 
 <!--QOUTE_START-->
-> In a world where you can be anything, be kind. - Oliver Gray.
+> "A dream you dream alone is only a dream. A dream you dream together is reality." - Yoko Ono
 <!--QUOTE_END-->
 
 *(Check back tomorrow for something new! 🙂)*
