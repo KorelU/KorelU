@@ -13,7 +13,7 @@ For more information about me and some of the pinned projects below, please visi
 ## Quote of the Day
 
 <!--QOUTE_START-->
-> "Start the day with love, spend the day with love, fill the day with love and end the day with love." - Sathya Sai Baba
+> "Others have seen what is and asked why. I have seen what could be and asked why not" - Pablo Picasso
 <!--QUOTE_END-->
 
 *(Check back tomorrow for something new! 🙂)*
