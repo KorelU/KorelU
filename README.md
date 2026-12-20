@@ -13,7 +13,7 @@ For more information about me and some of the pinned projects below, please visi
 ## Quote of the Day
 
 <!--QOUTE_START-->
-> "Others have seen what is and asked why. I have seen what could be and asked why not" - Pablo Picasso
+> "Health is the greatest of all possessions." - Jonathan Swift
 <!--QUOTE_END-->
 
 *(Check back tomorrow for something new! 🙂)*
