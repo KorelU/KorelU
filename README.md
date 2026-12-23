@@ -13,7 +13,7 @@ For more information about me and some of the pinned projects below, please visi
 ## Quote of the Day
 
 <!--QOUTE_START-->
-> "Facts are the enemy of truth." - Miguel de Cervantes
+> "You are not only responsible for what you say, but also for what you do not say." - Martin Luther
 <!--QUOTE_END-->
 
 *(Check back tomorrow for something new! 🙂)*
