@@ -13,7 +13,7 @@ For more information about me and some of the pinned projects below, please visi
 ## Quote of the Day
 
 <!--QOUTE_START-->
-> "It is the power of thought that gives man power over nature." - Hans Christian Andersen
+> "The difference between winning and losing is most often not quitting." - Walt Disney
 <!--QUOTE_END-->
 
 *(Check back tomorrow for something new! 🙂)*
