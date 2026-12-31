@@ -13,7 +13,7 @@ For more information about me and some of the pinned projects below, please visi
 ## Quote of the Day
 
 <!--QOUTE_START-->
-> "Failure is feedback. Learn from it and move on." - Jack Butcher
+> "If the grass is greener on the other side, maybe that's because you're not taking good care of your grass." - Unknown
 <!--QUOTE_END-->
 
 *(Check back tomorrow for something new! 🙂)*
