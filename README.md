@@ -13,7 +13,7 @@ For more information about me and some of the pinned projects below, please visi
 ## Quote of the Day
 
 <!--QOUTE_START-->
-> "Most people achieved their greatest success one step beyond what looked like their greatest failure." - Brian Tracy
+> "The less people know, the more stubbornly they know it." - Osho
 <!--QUOTE_END-->
 
 *(Check back tomorrow for something new! 🙂)*
